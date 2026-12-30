@@ -1,0 +1,73 @@
+description,category
+lunch at restaurant,Food
+coffee at cafe,Food
+dinner with friends,Food
+pizza delivery,Food
+breakfast sandwich,Food
+shawarma order,Food
+biryani takeaway,Food
+juice and snacks,Food
+burger meal,Food
+tea and cake,Food
+food delivery order,Food
+restaurant bill,Food
+supermarket shopping,Groceries
+milk and bread,Groceries
+vegetables from market,Groceries
+rice and flour,Groceries
+fruit purchase,Groceries
+eggs and yogurt,Groceries
+weekly groceries,Groceries
+cooking oil and spices,Groceries
+chicken from supermarket,Groceries
+detergent and soap,Groceries
+grocery store bill,Groceries
+bottled water pack,Groceries
+taxi to office,Transport
+metro card recharge,Transport
+bus ticket,Transport
+petrol refill,Transport
+parking fee,Transport
+ride to airport,Transport
+toll charge,Transport
+car wash and fuel,Transport
+cab fare home,Transport
+intercity bus fare,Transport
+train ticket,Transport
+metro ride,Transport
+electricity bill,Bills
+water bill payment,Bills
+internet monthly bill,Bills
+mobile recharge,Bills
+house rent,Bills
+gas cylinder,Bills
+phone postpaid bill,Bills
+streaming subscription,Bills
+insurance premium,Bills
+wifi payment,Bills
+apartment rent,Bills
+utility bill,Bills
+pharmacy medicine,Health
+doctor consultation,Health
+dental checkup,Health
+vitamin tablets,Health
+lab blood test,Health
+eye test and glasses,Health
+hospital visit fee,Health
+cough syrup,Health
+clinic appointment,Health
+gym membership,Health
+first aid supplies,Health
+prescription refill,Health
+new shoes,Shopping
+dress from mall,Shopping
+phone case,Shopping
+laptop bag,Shopping
+birthday gift,Shopping
+perfume purchase,Shopping
+online clothing order,Shopping
+headphones,Shopping
+wrist watch,Shopping
+home decor item,Shopping
+new jacket,Shopping
+cosmetics purchase,Shopping
